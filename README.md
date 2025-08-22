@@ -1,4 +1,5 @@
 # mcp-server-home-assistant
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/allenporter/mcp-server-home-assistant)](https://archestra.ai/mcp-catalog/allenporter__mcp-server-home-assistant)
 
 A Model Context Protocol Server for Home Assistant. See [Model Context Protocol](https://modelcontextprotocol.io/)
 for context.
